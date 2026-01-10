@@ -31,7 +31,8 @@ const Table = ({ rows, deleteRow , editRow}) => {
                         <td>{row.salary}</td>
                         <td className="action-buttons">
                             <button className="edit-btn" onClick={() => editRow(row.id)}><FontAwesomeIcon icon={faEdit} />Edit</button>
-                            <button className="delete-btn" onClick={() => deleteRow(row.id)}><FontAwesomeIcon icon={faTrash} />Delete</button>
+                            <button className="delete-btn" onClick={() => deleteRow(row.id)}><FontAwesomeIcon icon={faTrash} />Delete
+                            </button>
                         </td>
                     </tr>
                 ))}

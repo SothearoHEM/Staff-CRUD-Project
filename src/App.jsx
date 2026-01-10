@@ -6,9 +6,12 @@ import Modal from './components/modal.jsx'
 function App() {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [rows, setRows] = useState([
-        { id: '01', name: 'Sok Dara', sex: 'Male', phone: '0987654321', email: 'sokdara@example.com', position: 'Manager', salary: 5000 },
-        { id: '02', name: 'Chan Rithy', sex: 'Female', phone: '0976543210', email: 'chanrithy@example.com', position: 'Developer', salary: 4000 },
-        { id: '03', name: 'Lim Vanna', sex: 'Female', phone: '0965432109', email: 'limvanna@example.com', position: 'Designer', salary: 3500 },
+        { id: '01', name: 'Sok Dara', sex: 'Male', phone: '0987654321', email: 'sokdara@example.com', position: 'Manager', 
+            salary: 5000 },
+        { id: '02', name: 'Chan Rithy', sex: 'Female', phone: '0976543210', email: 'chanrithy@example.com', position: 'Developer', 
+            salary: 4000 },
+        { id: '03', name: 'Lim Vanna', sex: 'Female', phone: '0965432109', email: 'limvanna@example.com', position: 'Designer', 
+            salary: 3500 },
     ]);
     const [rowToEdit, setRowToEdit] = useState(null);
     const deleteRow = (id) => {
